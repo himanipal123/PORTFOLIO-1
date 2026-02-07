@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Himani Pal | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+/* Navbar */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:#222;
+    color:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    z-index:1000;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin:0 15px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.logo{
+    font-weight:600;
+}
+
+#darkBtn{
+    background:none;
+    border:none;
+    font-size:20px;
+    cursor:pointer;
+    color:white;
+}
+
+/* Hero */
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero span{
+    color:#0077ff;
+}
+
+.btn{
+    margin-top:20px;
+    padding:10px 20px;
+    background:#0077ff;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+/* Sections */
+.section{
+    padding:80px 40px;
+    text-align:center;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.card{
+    padding:20px;
+    background:white;
+    width:200px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* Contact links */
+.contact-links a{
+    display:block;
+    margin:10px 0;
+    color:#0077ff;
+    text-decoration:none;
+    font-weight:500;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#222;
+    color:white;
+}
+
+/* Dark Mode */
+.dark{
+    background:#121212;
+    color:white;
+}
+
+.dark .card{
+    background:#1e1e1e;
+    color:white;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+    }
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2 class="logo">Himani Pal</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="darkBtn">🌙</button>
+</nav>
+
+<section id="home" class="hero">
+    <h1>Hello, I'm <span>Himani Pal</span></h1>
+    <p>BTech First Year Student | Future Web Developer</p>
+    <a href="#" class="btn">Download Resume</a>
+</section>
+
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+        I am a BTech first year student passionate about coding and web development.
+        I practice problem solving daily and enjoy building projects using C, Python, HTML, and CSS.
+    </p>
+</section>
+
+<section id="skills" class="section">
+    <h2>My Skills</h2>
+    <div class="cards">
+        <div class="card">C Programming</div>
+        <div class="card">Python</div>
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">Problem Solving</div>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="cards">
+        <div class="card"><h3>Project 1</h3><p>Coming soon...</p></div>
+        <div class="card"><h3>Project 2</h3><p>Coming soon...</p></div>
+        <div class="card"><h3>Project 3</h3><p>Coming soon...</p></div>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <div class="contact-links">
+        <a href="mailto:h49157783@gmail.com">📧 h49157783@gmail.com</a>
+        <a href="https://www.linkedin.com/in/himani-pal-b82495396" target="_blank">🔗 LinkedIn Profile</a>
+        <a href="https://github.com/himanipal123" target="_blank">💻 GitHub Profile</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Himani Pal | Portfolio</p>
+</footer>
+
+<script>
+document.getElementById("darkBtn").onclick = function(){
+    document.body.classList.toggle("dark");
+};
+</script>
+
+</body>
+</html>
